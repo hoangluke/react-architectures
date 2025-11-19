@@ -1,0 +1,12 @@
+.flight-list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.flight-list__item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+

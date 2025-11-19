@@ -1,0 +1,12 @@
+.flight-card-with-actions {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.flight-card-with-actions__actions {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+

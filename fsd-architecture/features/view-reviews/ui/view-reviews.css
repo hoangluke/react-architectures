@@ -1,0 +1,20 @@
+.view-reviews {
+  padding: 20px;
+  margin-top: 20px;
+}
+
+.view-reviews__list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.view-reviews__item {
+  padding: 10px;
+  border-bottom: 1px solid #eee;
+}
+
+.view-reviews__rating {
+  margin-bottom: 5px;
+}
+

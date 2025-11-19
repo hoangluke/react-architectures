@@ -1,0 +1,10 @@
+.results-page {
+  padding: 20px;
+}
+
+.flight-list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+

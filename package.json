@@ -1,0 +1,29 @@
+{
+  "name": "fe-architectures",
+  "version": "1.0.0",
+  "description": "Front-End Architecture Examples - Classic, Modular, and FSD",
+  "private": true,
+  "scripts": {
+    "setup:classic": "cd classic-architecture && npm install",
+    "setup:modular": "cd modular-architecture && npm install",
+    "setup:fsd": "cd fsd-architecture && npm install",
+    "setup:mock": "cd mock-server && npm install",
+    "setup:all": "npm run setup:classic && npm run setup:modular && npm run setup:fsd && npm run setup:mock",
+    "dev:classic": "cd classic-architecture && npm run dev",
+    "dev:modular": "cd modular-architecture && npm run dev",
+    "dev:fsd": "cd fsd-architecture && npm run dev",
+    "dev:mock": "cd mock-server && npm start"
+  },
+  "keywords": [
+    "react",
+    "typescript",
+    "architecture",
+    "frontend",
+    "fsd",
+    "feature-sliced-design",
+    "modular",
+    "classic"
+  ],
+  "author": "",
+  "license": "MIT"
+}

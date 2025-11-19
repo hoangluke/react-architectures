@@ -1,0 +1,14 @@
+.flight-reviews {
+  padding: 20px;
+  margin-top: 20px;
+}
+
+.review-item {
+  padding: 10px;
+  border-bottom: 1px solid #eee;
+}
+
+.add-review {
+  margin-top: 20px;
+}
+

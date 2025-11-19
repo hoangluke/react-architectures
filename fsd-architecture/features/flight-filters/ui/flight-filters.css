@@ -1,0 +1,14 @@
+.flight-filters {
+  display: flex;
+  gap: 20px;
+  padding: 20px;
+  background: #f9f9f9;
+  margin-bottom: 20px;
+}
+
+.flight-filters__item {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+

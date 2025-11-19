@@ -1,0 +1,16 @@
+.view-booking-history {
+  padding: 20px;
+}
+
+.view-booking-history__list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.view-booking-history__item {
+  padding: 15px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+}
+

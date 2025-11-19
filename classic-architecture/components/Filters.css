@@ -1,0 +1,8 @@
+.filters {
+  display: flex;
+  gap: 20px;
+  padding: 20px;
+  background: #f9f9f9;
+  margin-bottom: 20px;
+}
+
