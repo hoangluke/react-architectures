@@ -4,7 +4,7 @@ Since these are front-end examples without a backend, the API calls will fail. H
 
 ## 🚀 Quick Start (Recommended)
 
-**Option 1: Use the Standalone Mock Server** (Easiest)
+**Option 1: Use the Standalone Mock Server** (Easiest - No Setup Required)
 
 1. Start the mock server:
 ```bash
@@ -22,16 +22,23 @@ npm run dev
 
 The Vite proxy is already configured to forward `/api` requests to `http://localhost:3001`!
 
-**Option 2: Use MSW (Mock Service Worker)** (Built-in)
+**Option 2: Use MSW (Mock Service Worker)** (Requires Initial Setup)
 
-MSW is already set up in each project. Just start the dev server:
+**First-time setup:** Generate the service worker file:
 ```bash
-cd classic-architecture  # or any project
+cd classic-architecture  # or modular-architecture or fsd-architecture
+npx msw init public/ --save
+```
+
+Then start the dev server:
+```bash
 npm install
 npm run dev
 ```
 
 MSW will automatically intercept API calls in development mode.
+
+**Note:** If you see MSW errors, see [MSW_SETUP.md](./MSW_SETUP.md) for troubleshooting.
 
 ---
 

@@ -1,24 +1,26 @@
-import React from 'react'
-import ReactDOM from 'react-dom/client'
-import { App } from '../app'
-import './index.css'
+import React from "react";
+import ReactDOM from "react-dom/client";
+import { App } from "../app";
+import "./index.css";
 
 async function enableMocking() {
-  if (process.env.NODE_ENV !== 'development') {
-    return
+  if (process.env.NODE_ENV !== "development") {
+    return;
   }
 
-  const { worker } = await import('./mocks/browser')
+  const { worker } = await import("./mocks/browser");
+
+  // Start MSW worker
+  // Service worker is auto-detected from public/mockServiceWorker.js
   return worker.start({
-    onUnhandledRequest: 'bypass',
-  })
+    onUnhandledRequest: "bypass",
+  });
 }
 
 enableMocking().then(() => {
-  ReactDOM.createRoot(document.getElementById('root')!).render(
+  ReactDOM.createRoot(document.getElementById("root")!).render(
     <React.StrictMode>
       <App />
-    </React.StrictMode>,
-  )
-})
-
+    </React.StrictMode>
+  );
+});

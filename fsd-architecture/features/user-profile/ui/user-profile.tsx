@@ -1,17 +1,17 @@
-import { useState } from 'react';
-import { Button } from '../../../../shared/ui/button';
-import { Input } from '../../../../shared/ui/input';
-import { useUpdateUserProfile } from '../model/use-update-user-profile';
-import { useUserProfile } from '../model/use-user-profile';
-import './user-profile.css';
+import { useState } from "react";
+import { Button } from "../../../shared/ui/button";
+import { Input } from "../../../shared/ui/input";
+import { useUpdateUserProfile } from "../model/use-update-user-profile";
+import { useUserProfile } from "../model/use-user-profile";
+import "./user-profile.css";
 
 // Feature: User Profile - business capability
 export const UserProfile = () => {
   const { user, isLoading } = useUserProfile();
   const { updateProfile } = useUpdateUserProfile();
   const [editing, setEditing] = useState(false);
-  const [name, setName] = useState('');
-  const [email, setEmail] = useState('');
+  const [name, setName] = useState("");
+  const [email, setEmail] = useState("");
 
   if (isLoading) return <div>Loading...</div>;
   if (!user) return <div>No user found</div>;
@@ -46,4 +46,3 @@ export const UserProfile = () => {
     </div>
   );
 };
-

@@ -9,6 +9,9 @@ async function enableMocking() {
   }
 
   const { worker } = await import("./mocks/browser");
+  
+  // Start MSW worker
+  // Service worker is auto-detected from public/mockServiceWorker.js
   return worker.start({
     onUnhandledRequest: "bypass",
   });

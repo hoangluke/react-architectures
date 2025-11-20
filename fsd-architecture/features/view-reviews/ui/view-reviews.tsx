@@ -1,6 +1,6 @@
-import { useViewReviews } from '../model/use-view-reviews';
-import { formatDate } from '../../../../shared/lib/formatters';
-import './view-reviews.css';
+import { useViewReviews } from "../model/use-view-reviews";
+import { formatDate } from "../../../shared/lib/formatters";
+import "./view-reviews.css";
 
 interface ViewReviewsProps {
   flightId: string;
@@ -18,7 +18,9 @@ export const ViewReviews = ({ flightId }: ViewReviewsProps) => {
       <div className="view-reviews__list">
         {reviews.map((review) => (
           <div key={review.id} className="view-reviews__item">
-            <div className="view-reviews__rating">{'⭐'.repeat(review.rating)}</div>
+            <div className="view-reviews__rating">
+              {"⭐".repeat(review.rating)}
+            </div>
             <p>{review.comment}</p>
             <small>{formatDate(review.createdAt)}</small>
           </div>
@@ -27,4 +29,3 @@ export const ViewReviews = ({ flightId }: ViewReviewsProps) => {
     </div>
   );
 };
-

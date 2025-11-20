@@ -35,15 +35,23 @@ The app will be available at `http://localhost:5173` and will automatically use 
 
 ### With MSW (Built-in Mocking)
 
-MSW is already configured in all projects. Just start the dev server:
+**First-time setup:** Generate the MSW service worker file:
 
 ```bash
 cd classic-architecture  # or modular-architecture or fsd-architecture
+npx msw init public/ --save
+```
+
+Then start the dev server:
+
+```bash
 npm install
 npm run dev
 ```
 
 MSW will automatically intercept API calls in development mode.
+
+**Note:** If you see MSW errors, see [MSW_SETUP.md](./MSW_SETUP.md) for troubleshooting.
 
 ### 3. Build for Production
 
