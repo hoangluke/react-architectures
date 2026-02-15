@@ -8,6 +8,8 @@ This repository contains three complete examples of a Travel Booking App impleme
 
 ## 🚀 Quick Start
 
+If "Terminal 1", "Terminal 2", or command-line steps are new to you, read **[TERMINAL_GUIDE.md](./TERMINAL_GUIDE.md)** first.
+
 ### Option 1: With Mock API Server (Recommended)
 
 **Terminal 1 - Start Mock API:**
@@ -51,6 +53,7 @@ FE-Architectures/
 ├── mock-server/            # Standalone Express mock API server
 ├── SETUP.md                 # Detailed setup guide
 ├── MOCK_API.md             # Mock API setup guide
+├── TERMINAL_GUIDE.md        # Terminal basics and workflow guide
 └── ARCHITECTURE_COMPARISON.md  # Architecture comparison guide
 ```
 
@@ -102,6 +105,7 @@ Each example implements the same Travel Booking App functionality:
 ## 📖 Documentation
 
 - **[SETUP.md](./SETUP.md)** - Complete setup and run instructions
+- **[TERMINAL_GUIDE.md](./TERMINAL_GUIDE.md)** - Detailed terminal basics and multi-terminal workflow
 - **[ARCHITECTURE_COMPARISON.md](./ARCHITECTURE_COMPARISON.md)** - Detailed architecture comparison with code examples
 
 ## 🎓 Learning Path

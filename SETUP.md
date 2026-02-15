@@ -7,6 +7,24 @@ This guide will help you set up and run each architecture example.
 - **Node.js** 18+ (recommended: use [nvm](https://github.com/nvm-sh/nvm) or [fnm](https://github.com/Schniz/fnm))
 - **npm** or **yarn** or **pnpm** package manager
 
+## Terminal Basics (Read Once)
+
+If you are new to command-line tools, this section explains exactly what to do.
+
+- A **terminal** is a text-based app where you run commands.
+- Each terminal window/tab runs one session. When docs say **"Terminal 1"** and **"Terminal 2"**, open two windows/tabs.
+- Keep long-running commands (like `npm start` or `npm run dev`) running in their own terminal.
+
+Useful commands in this repo:
+
+- `cd <folder>`: move into a directory (example: `cd mock-server`)
+- `npm install`: install dependencies
+- `npm start`: start the mock server
+- `npm run dev`: start a frontend development server
+- `Ctrl + C`: stop a running process in that terminal
+
+For a full beginner-friendly explanation, see **[TERMINAL_GUIDE.md](./TERMINAL_GUIDE.md)**.
+
 ## Quick Start
 
 ### With Mock API Server (Recommended)
@@ -23,7 +41,7 @@ The mock API will run on `http://localhost:3001`
 
 **Step 2: Start Frontend Project**
 
-In a new terminal:
+In a new terminal window/tab (keep the mock server running in Terminal 1):
 
 ```bash
 cd classic-architecture  # or modular-architecture or fsd-architecture
@@ -68,6 +86,8 @@ npm run preview
 ## Running All Projects
 
 You can run all three projects simultaneously in different terminal windows:
+
+If "Terminal 1 / 2 / 3" terminology is unfamiliar, read **[TERMINAL_GUIDE.md](./TERMINAL_GUIDE.md)** first.
 
 ### Terminal 1 - Classic Architecture
 ```bash

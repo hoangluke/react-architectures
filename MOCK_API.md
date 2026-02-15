@@ -4,6 +4,8 @@ Since these are front-end examples without a backend, the API calls will fail. H
 
 ## 🚀 Quick Start (Recommended)
 
+If you are unfamiliar with terminal commands, see **[TERMINAL_GUIDE.md](./TERMINAL_GUIDE.md)**.
+
 **Option 1: Use the Standalone Mock Server** (Easiest - No Setup Required)
 
 1. Start the mock server:
@@ -255,6 +257,8 @@ For presentation purposes, you can temporarily comment out API calls and use moc
 - ✅ All projects can use it via proxy
 
 ### Quick Start Commands
+
+Open two terminal windows/tabs and keep Terminal 1 running while using Terminal 2.
 
 **Terminal 1 - Mock Server:**
 ```bash
