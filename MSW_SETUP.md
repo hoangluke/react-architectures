@@ -91,6 +91,8 @@ After setup, each project should have:
 
 If MSW continues to have issues, use the standalone mock server:
 
+If you are new to terminal workflows, see **[TERMINAL_GUIDE.md](./TERMINAL_GUIDE.md)**.
+
 ```bash
 # Terminal 1
 cd mock-server
